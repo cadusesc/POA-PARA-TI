@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POA PRA TI: saídas em Porto Alegre com preço acessível, distância e formas de chegar.">
+  <title>POA PRA TI | Saídas que cabem no seu bolso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <div class="container topo">
+      <a href="index.html" class="logo">POA <span>PRA</span> TI</a>
+      <form class="busca" id="form-busca" action="index.html" method="get" role="search">
+        <input type="search" name="busca" id="campo-busca" placeholder="Buscar evento (ex: rock, grátis, réveillon)" aria-label="Buscar evento">
+        <button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><line x1="15" y1="15" x2="21" y2="21"/></svg></button>
+      </form>
+    </div>
+    <nav class="menu-barra" aria-label="Menu principal">
+      <div class="container">
+        <ul>
+          <li><a href="index.html" class="ativo">Início</a></li>
+          <li><a href="evento-bellaqeva.html">Bellaqeva no Opinião</a></li>
+          <li><a href="evento-reveillon.html">Réveillon 2027</a></li>
+          <li><a href="evento-oasis.html">Tributo Oasis</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="vitrine">
+
+      <article class="bloco-evento coluna-esquerda" data-preco="25" data-busca="bellaqeva opinião opiniao show rock música musica cidade baixa dezembro pago ingresso">
+        <a href="evento-bellaqeva.html" class="banner banner-rock" aria-label="Ver detalhes de Bellaqeva no Opinião">
+          <span>BELLAQEVA<br>no Opinião</span>
+        </a>
+        <div class="etiquetas">
+          <span class="etiqueta">🎸 Show</span>
+          <span class="etiqueta">📅 12/12/2026</span>
+          <span class="etiqueta preco">A partir de R$ 25</span>
+          <span class="etiqueta aviso-orcamento"></span>
+        </div>
+        <h2>Bellaqeva · Bar Opinião</h2>
+        <p>Noite de show no Opinião, casa tradicional da Cidade Baixa. Abertura às 18h30, para maiores de 16 anos. Os ingressos mudam de preço conforme o lote.</p>
+        <a href="evento-bellaqeva.html" class="botao">Ver detalhes</a>
+      </article>
+
+      <section class="coluna-meio">
+        <div>
+          <h1>Sair em Porto Alegre <span>sem estourar o orçamento</span></h1>
+          <p>O POA PRA TI reúne saídas reais na cidade com o preço do ingresso, a distância até o local e como chegar.</p>
+          <p>É feito para quem quer curtir com os amigos, mas tem pouco dinheiro no fim do mês e dificuldade para se deslocar à noite.</p>
+        </div>
+
+        <div class="texto-deslocado">
+          <h2>O que você vê em cada saída</h2>
+          <ul class="lista-info">
+            <li>💸 <strong>Preço</strong> do ingresso ou aviso de entrada grátis</li>
+            <li>📍 <strong>Distância</strong> até o local, pela sua localização</li>
+            <li>🚌 <strong>Como chegar</strong> com rota de ônibus no mapa</li>
+          </ul>
+          <div class="orcamento">
+            <label for="orcamento">Quanto você pode gastar? (R$)</label>
+            <input type="number" id="orcamento" value="300" min="0" step="10">
+          </div>
+        </div>
+      </section>
+
+      <article class="bloco-evento coluna-direita" data-preco="0" data-busca="réveillon reveillon virada ano novo festa grátis gratis gratuito parque harmonia shows fogos samba hip hop dezembro">
+        <div class="etiquetas">
+          <span class="etiqueta">🎆 Festa da virada</span>
+          <span class="etiqueta">📅 31/12/2026</span>
+          <span class="etiqueta gratis">Grátis</span>
+          <span class="etiqueta aviso-orcamento"></span>
+        </div>
+        <h2>Réveillon Porto Alegre 2027</h2>
+        <p>Festa da virada no Parque Harmonia, com sete horas de shows, de samba a hip hop, e queima de fogos. A entrada é gratuita.</p>
+        <a href="evento-reveillon.html" class="botao">Ver detalhes</a>
+        <a href="evento-reveillon.html" class="banner banner-reveillon" aria-label="Ver detalhes do Réveillon Porto Alegre 2027">
+          <span>RÉVEILLON<br>POA 2027</span>
+        </a>
+      </article>
+
+      <p class="sem-resultado" id="sem-resultado" hidden>Nenhum evento encontrado para essa busca. Tente outra palavra, como "rock" ou "grátis".</p>
+    </div>
+
+    <section class="mais-eventos">
+      <h2>Mais saídas</h2>
+      <div class="grade-extra">
+        <article class="bloco-evento" data-preco="20" data-busca="tributo oasis songbirds rock banda show música musica hard rock cafe pontal shopping cristal orla dezembro pago ingresso wonderwall">
+          <a href="evento-oasis.html" class="banner banner-oasis" aria-label="Ver detalhes do Tributo Oasis no Hard Rock Cafe">
+            <span>TRIBUTO<br>OASIS</span>
+          </a>
+          <div class="etiquetas">
+            <span class="etiqueta">🎸 Tributo ao vivo</span>
+            <span class="etiqueta">📅 17/12/2026</span>
+            <span class="etiqueta preco">A partir de R$ 20</span>
+            <span class="etiqueta aviso-orcamento"></span>
+          </div>
+          <h2>Tributo Oasis · Hard Rock Cafe</h2>
+          <p>A banda Songbirds toca clássicos do Oasis, como Wonderwall e Don't Look Back in Anger, no Hard Rock Cafe Porto Alegre. Quinta-feira, às 20h.</p>
+          <a href="evento-oasis.html" class="botao">Ver detalhes</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p><strong>POA PRA TI</strong> · Projeto do curso Desenvolve Front-End · Carlos Eduardo Senff Oliveira</p>
+      <p>Confira sempre as informações nas páginas oficiais antes de sair de casa.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
